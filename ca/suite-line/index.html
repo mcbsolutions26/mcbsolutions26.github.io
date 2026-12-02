@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suite Line · MCBSolutions</title>
+<meta name="description" content="UniLine, MultiLine i PlanLine: esquemes unifilars, multifilars i plànols elèctrics per a Windows, amb fulls de text, fórmules i calculadora. Beta gratuïta.">
+<link rel="canonical" href="https://mcbsolutions.eu/ca/suite-line/">
+<link rel="alternate" hreflang="es" href="https://mcbsolutions.eu/suite-line/">
+<link rel="alternate" hreflang="ca" href="https://mcbsolutions.eu/ca/suite-line/">
+<link rel="alternate" hreflang="en" href="https://mcbsolutions.eu/en/suite-line/">
+<link rel="alternate" hreflang="x-default" href="https://mcbsolutions.eu/suite-line/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Suite Line · MCBSolutions">
+<meta property="og:description" content="UniLine, MultiLine i PlanLine: esquemes unifilars, multifilars i plànols elèctrics per a Windows, amb fulls de text, fórmules i calculadora. Beta gratuïta.">
+<meta property="og:url" content="https://mcbsolutions.eu/ca/suite-line/">
+<meta property="og:image" content="https://mcbsolutions.eu/assets/img/logo-mcb-og.jpg">
+<meta name="theme-color" content="#0f151e">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(../../assets/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(../../assets/fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(../../assets/fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(../../assets/fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:600;font-display:swap;src:url(../../assets/fonts/space-grotesk-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(../../assets/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url(../../assets/fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-display:swap;src:url(../../assets/fonts/jetbrains-mono-latin-500-normal.woff2) format("woff2")}
+body{margin:0;background:#0f151e}
+html{scroll-behavior:smooth}
+a{color:#7fb4ff}a:hover{color:#b3d2ff}
+.btn-main{transition:background .15s, transform .15s}
+.btn-main:hover{background:#ffbe66 !important;color:#10161f !important;transform:translateY(-1px)}
+.btn-ghost{transition:border-color .15s, background .15s}
+.btn-ghost:hover{border-color:#7fb4ff !important;color:#ffffff !important;background:#17202d !important}
+.nav-link:hover{color:#ffffff !important}
+.menu-item:hover{background:#1c2736 !important;color:#ffffff !important}
+.nav-burger{display:none !important}
+@media (max-width: 860px){
+.nav-desk{display:none !important}
+.nav-burger{display:inline-flex !important}
+}
+@media (min-width: 861px){
+.nav-panel{display:none !important}
+}
+.card-app{transition:border-color .2s, transform .2s}
+.card-app:hover{border-color:#f2a33c !important;transform:translateY(-3px)}
+.dots{background-image:radial-gradient(#243042 1px, transparent 1px);background-size:22px 22px}
+details summary{list-style:none;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+details[open] .faq-plus{transform:rotate(45deg)}
+.faq-plus{transition:transform .15s}
+:focus-visible{outline:2px solid #7fb4ff;outline-offset:3px}
+[hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #e8edf5; background: #0f151e; line-height: 1.55; font-size: 17px">
+
+<header style="position: sticky; top: 0; z-index: 20; background: #0f151e; border-bottom: 1px solid #1f2a3a">
+<div style="max-width: 1160px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="../../ca/" aria-label="MCBSolutions, inici" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #ffffff; min-height: 44px">
+<img src="../../assets/img/logo-mcb-96.png" alt="" width="40" height="40" style="display: block; width: 40px; height: 40px; border-radius: 8px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: -0.01em">MCBSolutions</span>
+</a>
+<nav class="nav-desk" aria-label="Menú principal" style="display: flex; align-items: center; gap: 26px; font-size: 15px">
+<details style="position: relative">
+<summary class="nav-link" style="color: #b6c2d2; padding: 12px 0; display: flex; align-items: center; gap: 6px">Productes<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 3.5l3 3 3-3" stroke="#b6c2d2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+<div style="position: absolute; top: 46px; left: -14px; min-width: 210px; background: #151d29; border: 1px solid #2b394d; border-radius: 10px; padding: 8px; display: flex; flex-direction: column; box-shadow: 0 18px 40px rgba(0,0,0,0.5)">
+<a class="menu-item" href="#inicio" style="color: #e8edf5; text-decoration: none; padding: 11px 12px; border-radius: 6px; font-weight: 600">Suite Line</a>
+<a class="menu-item" href="#apps" style="color: #b6c2d2; text-decoration: none; padding: 11px 12px; border-radius: 6px">UniLine</a>
+<a class="menu-item" href="#apps" style="color: #b6c2d2; text-decoration: none; padding: 11px 12px; border-radius: 6px">MultiLine</a>
+<a class="menu-item" href="#apps" style="color: #b6c2d2; text-decoration: none; padding: 11px 12px; border-radius: 6px">PlanLine</a>
+</div>
+</details>
+<a class="nav-link" href="../../ca/#proyectos" style="color: #b6c2d2; text-decoration: none; padding: 12px 0">Projectes</a>
+<a class="nav-link" href="../../ca/#quienes" style="color: #b6c2d2; text-decoration: none; padding: 12px 0">Qui som</a>
+<details style="position: relative">
+<summary class="nav-link" style="color: #b6c2d2; padding: 12px 0; display: flex; align-items: center; gap: 6px">Suport<svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 3.5l3 3 3-3" stroke="#b6c2d2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+<div style="position: absolute; top: 46px; left: -14px; min-width: 210px; background: #151d29; border: 1px solid #2b394d; border-radius: 10px; padding: 8px; display: flex; flex-direction: column; box-shadow: 0 18px 40px rgba(0,0,0,0.5)">
+<a class="menu-item" href="#preguntas" style="color: #b6c2d2; text-decoration: none; padding: 11px 12px; border-radius: 6px">Preguntes freqüents</a>
+<a class="menu-item" href="mailto:soporte@mcbsolutions.eu" style="color: #b6c2d2; text-decoration: none; padding: 11px 12px; border-radius: 6px">Escriure a Suport</a>
+<a class="menu-item" href="../../privacidad/ca/" style="color: #b6c2d2; text-decoration: none; padding: 11px 12px; border-radius: 6px">Privacitat</a>
+<a class="menu-item" href="../../condiciones-beta/ca/" style="color: #b6c2d2; text-decoration: none; padding: 11px 12px; border-radius: 6px">Condicions</a>
+</div>
+</details>
+<a class="nav-link" href="../../ca/#contacto" style="color: #b6c2d2; text-decoration: none; padding: 12px 0">Contacte</a>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9aa7b8; border: 1px solid #2b394d; border-radius: 6px; padding: 6px 10px"><a href="../../suite-line/" lang="es" aria-label="Castellano" style="color: #9aa7b8; text-decoration: none">ES</a> · <strong style="color: #ffffff; font-weight: 500">CA</strong> · <a href="../../en/suite-line/" lang="en" aria-label="English" style="color: #9aa7b8; text-decoration: none;">EN</a></span>
+</nav>
+<button class="nav-burger" type="button" aria-controls="menu-movil" aria-expanded="false" aria-label="Obrir el menú" data-abrir="Obrir el menú" data-cerrar="Tancar el menú" style="align-items: center; justify-content: center; width: 46px; height: 46px; background: transparent; border: 1px solid #2b394d; border-radius: 8px; cursor: pointer; padding: 0">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 6h16M3 11h16M3 16h16" stroke="#ffffff" stroke-width="2" stroke-linecap="round"></path></svg>
+</button>
+</div>
+<nav class="nav-panel" id="menu-movil" hidden aria-label="Menú principal, mòbil" style="display: flex; flex-direction: column; padding: 8px 24px 20px; border-top: 1px solid #1f2a3a; font-size: 17px">
+<p style="margin: 0; padding: 14px 0 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9aa7b8">Productes</p>
+<a href="#inicio" style="color: #ffffff; text-decoration: none; padding: 12px 0 12px 12px">Suite Line</a>
+<a href="#apps" style="color: #b6c2d2; text-decoration: none; padding: 12px 0 12px 24px">UniLine</a>
+<a href="#apps" style="color: #b6c2d2; text-decoration: none; padding: 12px 0 12px 24px">MultiLine</a>
+<a href="#apps" style="color: #b6c2d2; text-decoration: none; padding: 12px 0 12px 24px">PlanLine</a>
+<a href="../../ca/#proyectos" style="color: #ffffff; text-decoration: none; padding: 14px 0; border-top: 1px solid #1f2a3a">Projectes</a>
+<a href="../../ca/#quienes" style="color: #ffffff; text-decoration: none; padding: 14px 0; border-top: 1px solid #1f2a3a">Qui som</a>
+<p style="margin: 0; padding: 14px 0 4px; border-top: 1px solid #1f2a3a; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #9aa7b8">Suport</p>
+<a href="#preguntas" style="color: #b6c2d2; text-decoration: none; padding: 12px 0 12px 24px">Preguntes freqüents</a>
+<a href="mailto:soporte@mcbsolutions.eu" style="color: #b6c2d2; text-decoration: none; padding: 12px 0 12px 24px">Escriure a Suport</a>
+<a href="../../ca/#contacto" style="color: #ffffff; text-decoration: none; padding: 14px 0; border-top: 1px solid #1f2a3a">Contacte</a>
+<p style="margin: 0; padding: 14px 0 0; border-top: 1px solid #1f2a3a; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #9aa7b8"><a href="../../suite-line/" lang="es" aria-label="Castellano" style="color: #9aa7b8; text-decoration: none; display: inline-block; padding: 8px 4px">ES</a> · <strong style="color: #ffffff; font-weight: 500">CA</strong> · <a href="../../en/suite-line/" lang="en" aria-label="English" style="color: #9aa7b8; text-decoration: none; display: inline-block; padding: 8px 4px">EN</a></p>
+</nav>
+
+</header>
+
+<section id="inicio" class="dots" style="border-bottom: 1px solid #1f2a3a">
+<div style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 64px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #f2a33c">Dissenyades per facilitar la feina a l’aula</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.06; letter-spacing: -0.025em; color: #ffffff">Esquemes i plànols elèctrics, sense complicacions.</h1>
+<p style="margin: 0; font-size: 19px; color: #b6c2d2; max-width: 34em">UniLine, MultiLine i PlanLine són tres editors senzills per a unifilars, multifilars i plànols. A més, permeten treballar en fulls de text amb fórmules i calculadora. Els obres, dibuixes, resols i exportes.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+<a class="btn-main" href="#apps" style="display: inline-flex; align-items: center; gap: 10px; background: #f2a33c; color: #10161f; text-decoration: none; font-weight: 600; font-size: 17px; padding: 15px 24px; border-radius: 10px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2v10m0 0l-4-4m4 4l4-4M3 15h12" stroke="#10161f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+Descarregar gratis
+</a>
+<a class="btn-ghost" href="#empezar" style="display: inline-flex; align-items: center; color: #e8edf5; text-decoration: none; font-weight: 500; font-size: 17px; padding: 14px 22px; border-radius: 10px; border: 1px solid #33435a">Veure com funciona</a>
+</div>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; color: #b6c2d2">
+<li style="display: flex; align-items: center; gap: 7px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#6fd08c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sense registre ni compte</li>
+<li style="display: flex; align-items: center; gap: 7px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#6fd08c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Funciona sense connexió</li>
+<li style="display: flex; align-items: center; gap: 7px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#6fd08c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Català, castellà i anglès</li>
+</ul>
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<div style="border: 1px solid #2b394d; border-radius: 12px; overflow: hidden; background: #0c1120; box-shadow: 0 24px 60px rgba(0,0,0,0.45)">
+<img src="../../assets/img/collage-apps.webp" alt="Un esquema unifilar d’UniLine, un esquema multifilar de MultiLine, un plànol de PlanLine i un full de text amb fórmules i calculadora, en finestres superposades sobre fons fosc" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover">
+</div>
+</div>
+</div>
+</section>
+
+<section id="video" style="border-bottom: 1px solid #1f2a3a">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7fb4ff">Mira-ho en acció</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.12; letter-spacing: -0.02em; color: #ffffff">De l’enunciat al PDF final, sense canviar de programa.</h2>
+<p style="margin: 0; color: #b6c2d2; font-size: 18px">Un vídeo per aplicació: dibuix, fórmules, calculadora i exportació en un mateix fitxer.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<figure style="flex: 1 1 320px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<video controls preload="none" playsinline poster="../../assets/img/poster-uniline.webp" src="../../assets/video/uniline_store_ca.mp4" aria-label="Vídeo d’UniLine: exercici complet d’habitatge amb autoconsum, de l’enunciat al PDF" style="display: block; width: 100%; aspect-ratio: 16 / 9; background: #0c1120; border: 1px solid #2b394d; border-radius: 12px"></video>
+<figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; color: #ffffff">UniLine</span><span style="font-size: 15px; color: #9aa7b8">Habitatge amb autoconsum, de l’enunciat al PDF</span></figcaption>
+</figure>
+<figure style="flex: 1 1 320px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<video controls preload="none" playsinline poster="../../assets/img/poster-multiline.webp" src="../../assets/video/multiline_store_ca.mp4" aria-label="Vídeo de MultiLine: exercici de taller trifàsic, de l’enunciat al PDF" style="display: block; width: 100%; aspect-ratio: 16 / 9; background: #0c1120; border: 1px solid #2b394d; border-radius: 12px"></video>
+<figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; color: #ffffff">MultiLine</span><span style="font-size: 15px; color: #9aa7b8">Taller trifàsic, de l’enunciat al PDF</span></figcaption>
+</figure>
+<figure style="flex: 1 1 320px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<video controls preload="none" playsinline poster="../../assets/img/poster-planline.webp" src="../../assets/video/planline_store_ca.mp4" aria-label="Vídeo de PlanLine: l’habitatge en planta, de l’enunciat al PDF" style="display: block; width: 100%; aspect-ratio: 16 / 9; background: #0c1120; border: 1px solid #2b394d; border-radius: 12px"></video>
+<figcaption style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; color: #ffffff">PlanLine</span><span style="font-size: 15px; color: #9aa7b8">L’habitatge en planta, de l’enunciat al PDF</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section>
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px 40px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7fb4ff">El problema de sempre</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.12; letter-spacing: -0.02em; color: #ffffff">Cada alumne amb un programa diferent. Cada lliurament en un format diferent.</h2>
+<p style="margin: 0; color: #b6c2d2; font-size: 18px">Aprendre a fer servir la majoria de programes és feixuc: entre registres i configuracions se’n va el temps que s’hauria de dedicar a la tasca. Aquestes apps treuen aquest peatge.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 300px; min-width: 0; background: #151d29; border: 1px solid #243042; border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9aa7b8; text-decoration: line-through">Instal·lar, registrar-se, configurar</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: #ffffff">Obrir i dibuixar</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">S’instal·len des de la Microsoft Store amb un clic. Sense compte, sense llicències per repartir i sense dependre del wifi del centre. Properament, també com a versió web instal·lable per a Chromebook.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: #151d29; border: 1px solid #243042; border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9aa7b8; text-decoration: line-through">Línies tortes i símbols a mà</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: #ffffff">El traçat es fa sol</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Les línies surten en angle recte des de cada terminal i segueixen el símbol quan el mous. Circuits i proteccions es numeren automàticament.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: #151d29; border: 1px solid #243042; border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9aa7b8; text-decoration: line-through">Vint formats per corregir</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: #ffffff">Un PDF a escala, igual per a tothom</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Amb caixetí, llegenda de símbols i taula de circuits. El que es veu al full és el que es lliura.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="apps" style="scroll-margin-top: 70px">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7fb4ff">Tres apps, una mateixa manera de treballar</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.12; letter-spacing: -0.02em; color: #ffffff">Tria la que necessites, instal·la-la amb un clic i prova-la.</h2>
+<p style="margin: 0; color: #b6c2d2; font-size: 18px">Versió beta gratuïta i plenament funcional per a Windows, fins al 30 de juny de 2027. Totes tres inclouen simbologia normalitzada UNE-EN 60617, solar fotovoltaica i domòtica, fulls de text amb 79 fórmules i calculadora.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 22px; align-items: stretch">
+
+<article class="card-app" style="flex: 1 1 320px; min-width: 0; background: #151d29; border: 1px solid #243042; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative">
+<img src="../../assets/img/esquema-uniline.webp" alt="Esquema unifilar del quadre general d’un habitatge de 90 m² amb sistema domòtic, dibuixat amb UniLine" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #ffffff; border-bottom: 1px solid #243042">
+</div>
+<div style="padding: 26px; display: flex; flex-direction: column; gap: 14px; flex: 1 1 auto">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #f2a33c">Esquemes unifilars</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 700; color: #ffffff; letter-spacing: -0.01em">UniLine</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 16px; color: #b6c2d2; flex: 1 1 auto">
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Simbologia UNE-EN 60617, amb solar, recàrrega de vehicle elèctric i domòtica</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Quadres elèctrics en vista frontal: més de 30 aparells de carril DIN, cablejat de born a born i llista de materials</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Secció, longitud i designació del cable sobre el traç</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>PDF a mida real, amb caixetí, taula de circuits i llegenda</span></li>
+</ul>
+<a class="btn-main" href="https://apps.microsoft.com/detail/9NLF6Z858HDM?hl=ca-es" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 8px; background: #f2a33c; color: #10161f; text-decoration: none; font-weight: 600; padding: 14px 18px; border-radius: 10px; margin-top: 6px">Obtenir UniLine gratis</a>
+</div>
+</article>
+
+<article class="card-app" style="flex: 1 1 320px; min-width: 0; background: #151d29; border: 1px solid #243042; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative">
+<img src="../../assets/img/esquema-multiline.webp" alt="Esquemes multifilars de tres quadres amb embarrats L1, L2, L3, N i PE, dibuixats amb MultiLine" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #ffffff; border-bottom: 1px solid #243042">
+</div>
+<div style="padding: 26px; display: flex; flex-direction: column; gap: 14px; flex: 1 1 auto">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #f2a33c">Esquemes multifilars</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 700; color: #ffffff; letter-spacing: -0.01em">MultiLine</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 16px; color: #b6c2d2; flex: 1 1 auto">
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Simbologia UNE-EN 60617, amb solar i domòtica, i aparells de diversos pols desplegats</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Feixos de conductors amb el color de cada fase, neutre i protecció</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Caixa de borns i empalmament de cada conductor amb el del seu color, automàtics en unir línies</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Embarrats L1, L2, L3, N i PE; obre projectes d’UniLine</span></li>
+</ul>
+<a class="btn-main" href="https://apps.microsoft.com/detail/9N6L8XNXKM2P?hl=ca-es" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 8px; background: #f2a33c; color: #10161f; text-decoration: none; font-weight: 600; padding: 14px 18px; border-radius: 10px; margin-top: 6px">Obtenir MultiLine gratis</a>
+</div>
+</article>
+
+<article class="card-app" style="flex: 1 1 320px; min-width: 0; background: #151d29; border: 1px solid #243042; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative">
+<img src="../../assets/img/plano-planline.webp" alt="Plànol de planta d’un habitatge amb instal·lació de domòtica, llegenda i caixetí, dibuixat amb PlanLine" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #ffffff; border-bottom: 1px solid #243042">
+</div>
+<div style="padding: 26px; display: flex; flex-direction: column; gap: 14px; flex: 1 1 auto">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #f2a33c">Plànols d’instal·lacions</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 700; color: #ffffff; letter-spacing: -0.01em">PlanLine</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 16px; color: #b6c2d2; flex: 1 1 auto">
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Murs, portes, escales i símbols, a escala d’A4 a A0, i plànol vertical de l’edifici</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Instal·lació elèctrica, d’enllaç, solar a mida real, domòtica, telecomunicacions, emergència i contra incendis</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Amidaments automàtics: superfícies, metres de línia i unitats</span></li>
+<li style="display: flex; gap: 9px"><span aria-hidden="true" style="color: #f2a33c">—</span><span>Plantes alineades a partir d’una inicial</span></li>
+</ul>
+<a class="btn-main" href="https://apps.microsoft.com/detail/9N21LV9DWMCX?hl=ca-es" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; gap: 8px; background: #f2a33c; color: #10161f; text-decoration: none; font-weight: 600; padding: 14px 18px; border-radius: 10px; margin-top: 6px">Obtenir PlanLine gratis</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="aula" style="scroll-margin-top: 70px">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7fb4ff">Per a qui</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.12; letter-spacing: -0.02em; color: #ffffff">Van néixer a classe. Serveixen igual a l’obra.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 300px; min-width: 0; border-top: 2px solid #c8874a; padding: 22px 4px 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #ffffff">Professorat</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Tot el grup fa servir la mateixa eina i lliura en el mateix format. Menys temps explicant el programa i més temps per als continguts.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border-top: 2px solid #4a90e2; padding: 22px 4px 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #ffffff">Alumnat</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Dibuixes a casa sense connexió, sense crear cap compte. El projecte es desa en un fitxer teu i l’exportes a PDF, PNG o SVG.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border-top: 2px solid #9bbf3c; padding: 22px 4px 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #ffffff">Instal·ladors</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Un unifilar net per a la memòria tècnica o un plànol amb amidaments per al pressupost, sense obrir un programa de CAD complet.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="empezar" style="scroll-margin-top: 70px">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px">
+<div class="dots" style="background-color: #131a24; border: 1px solid #243042; border-radius: 16px; padding: 44px 32px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 700px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7fb4ff">Com començar</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.12; letter-spacing: -0.02em; color: #ffffff">Tres passos i ja estàs dibuixant.</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 28px">
+<li style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #f2a33c">01</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #ffffff">Instal·la des de la Store</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Prem «Obtenir» a la Microsoft Store. No hi ha formulari ni correu de confirmació.</p>
+</li>
+<li style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #f2a33c">02</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #ffffff">Col·loca símbols i uneix</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Arrossega des de la paleta. Amb l’imant, les línies s’enganxen soles a cada terminal.</p>
+</li>
+<li style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #f2a33c">03</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; color: #ffffff">Exporta el PDF</h3>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Omple el caixetí i exporta a escala, amb llegenda. A punt per lliurar o imprimir.</p>
+</li>
+</ol>
+<div>
+<a class="btn-main" href="#apps" style="display: inline-flex; align-items: center; background: #f2a33c; color: #10161f; text-decoration: none; font-weight: 600; font-size: 17px; padding: 15px 24px; border-radius: 10px">Triar la meva app</a>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #7fb4ff">Qui hi ha al darrere</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.12; letter-spacing: -0.02em; color: #ffffff">Compartir el que s’ha après a l’ofici i a les aules.</h2>
+</div>
+<div style="flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<blockquote style="margin: 0; font-size: 21px; line-height: 1.5; color: #e8edf5">«Estudiant en línia vaig comprovar com n’és d’escàs el temps quan es compagina amb la feina i la família. Per això vaig crear aquestes tres aplicacions: fàcils de fer servir, perquè el temps vagi a la tasca i no al programa, i útils perquè els docents facin l’aprenentatge més visual.»</blockquote>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Darrere de <strong style="color: #ffffff">MCBSolutions</strong> hi ha un electricista i estudiant que desenvolupa eines per al seu propi ofici i per facilitar l’aprenentatge dels estudiants.</p>
+<p style="margin: 0; color: #b6c2d2; font-size: 16px">Pots enviar suggeriments i errors des de la mateixa aplicació. Es llegeixen tots.</p>
+</div>
+</div>
+</section>
+
+<section id="preguntas" style="scroll-margin-top: 70px">
+<div style="max-width: 820px; margin: 0 auto; padding: 64px 24px 40px; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.12; letter-spacing: -0.02em; color: #ffffff">Preguntes freqüents</h2>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #243042">
+<details style="border-bottom: 1px solid #243042">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #ffffff; min-height: 44px"><span>De debò que són gratis?</span><span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: #f2a33c; line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 0 22px; color: #b6c2d2; font-size: 16px">Sí. Són versions beta gratuïtes amb totes les funcions, fins al 30 de juny de 2027; l’aplicació avisa durant el mes anterior. Després estaran disponibles a la Microsoft Store, amb enllaços nous, des d’1,99 € per aplicació. Els teus projectes continuen sent teus i es poden desar sempre.</p>
+</details>
+<details style="border-bottom: 1px solid #243042">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #ffffff; min-height: 44px"><span>Cal crear un compte o donar alguna dada?</span><span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: #f2a33c; line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 0 22px; color: #b6c2d2; font-size: 16px">No. No hi ha registre, ni correu, ni targeta. Els dibuixos es desen només al teu equip i no s’envien a ningú si no prems «Envia» per enviar un suggeriment.</p>
+</details>
+<details style="border-bottom: 1px solid #243042">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #ffffff; min-height: 44px"><span>Funcionen als ordinadors del centre?</span><span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: #f2a33c; line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 0 22px; color: #b6c2d2; font-size: 16px">Funcionen a Windows i s’instal·len des de la Microsoft Store. Un cop instal·lades no necessiten connexió a internet.</p>
+</details>
+<details style="border-bottom: 1px solid #243042">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #ffffff; min-height: 44px"><span>I a Chromebook?</span><span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: #f2a33c; line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 0 22px; color: #b6c2d2; font-size: 16px">Encara no. Està prevista una versió web instal·lable per a Chromebook abans que comenci el curs vinent. Si el teu centre la necessita, escriu-nos i t’avisarem quan estigui a punt.</p>
+</details>
+<details style="border-bottom: 1px solid #243042">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #ffffff; min-height: 44px"><span>Substitueixen el càlcul de la instal·lació?</span><span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: #f2a33c; line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 0 22px; color: #b6c2d2; font-size: 16px">No. Ajuden a dibuixar esquemes i plànols. No substitueixen el càlcul ni la revisió d’un professional, ni la normativa que correspongui.</p>
+</details>
+</div>
+</div>
+</section>
+
+<section>
+<div style="max-width: 1160px; margin: 0 auto; padding: 56px 24px 88px">
+<div style="background: #f2a33c; border-radius: 18px; padding: 56px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.9rem, 4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.02em; color: #10161f; max-width: 18em">Prova-la a la pràctica següent.</h2>
+<p style="margin: 0; font-size: 18px; color: #2a2010; max-width: 34em">Instal·lar-la costa un clic i no et compromet a res. Si no et convenç, la desinstal·les i llestos.</p>
+<a href="#apps" class="btn-dark" style="display: inline-flex; align-items: center; gap: 10px; background: #10161f; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 17px; padding: 16px 28px; border-radius: 10px; margin-top: 6px">Descarregar gratis a la Microsoft Store</a>
+<p style="margin: 0; font-size: 15px; color: #2a2010">Ets docent i vols comentar-ho abans? <a href="mailto:mcbsolutions@outlook.es" style="color: #10161f; font-weight: 600">mcbsolutions@outlook.es</a></p>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #1f2a3a; background: #0c1118">
+<div style="max-width: 1160px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; font-size: 15px; color: #9aa7b8">
+<p style="margin: 0">© 2026 MCBSolutions. Tots els drets reservats.</p>
+<nav aria-label="Enllaços legals" style="display: flex; flex-wrap: wrap; gap: 8px 22px">
+<a href="../../ca/" style="color: #b6c2d2">MCBSolutions</a>
+<a href="../../privacidad/ca/" style="color: #b6c2d2">Privacitat</a>
+<a href="../../condiciones-beta/ca/" style="color: #b6c2d2">Condicions de la beta</a>
+<a href="mailto:soporte@mcbsolutions.eu" style="color: #b6c2d2">Suport</a>
+<a href="mailto:mcbsolutions@outlook.es" style="color: #b6c2d2">Contacte</a>
+</nav>
+</div>
+</footer>
+
+</div>
+<script>
+(function(){
+  var b=document.querySelector('.nav-burger'),p=document.getElementById('menu-movil');
+  if(b&&p){
+    function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?b.dataset.cerrar:b.dataset.abrir);}
+    b.addEventListener('click',function(){set(p.hidden);});
+    p.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  }
+  var ds=document.querySelectorAll('header details');
+  document.addEventListener('click',function(e){ds.forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});
+  ds.forEach(function(d){d.addEventListener('click',function(e){if(e.target.closest('a'))d.removeAttribute('open');});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(d){d.removeAttribute('open');});});
+})();
+</script>
+</body>
+</html>
